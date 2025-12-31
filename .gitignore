@@ -1,0 +1,13 @@
+*.pem
+.env
+__pycache__/
+*.pyc
+*.log
+infrastructure_info.json
+results/
+benchmark_results.json
+results.json
+venv/
+.venv/
+.DS_Store
+report/*.pdf
